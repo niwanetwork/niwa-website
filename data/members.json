@@ -91,13 +91,12 @@
       "title": "F-Zero Wiki",
       "description": "Founded on Wikia in November 2007, F-Zero Wiki became independent with NIWA's help in 2011. F-Zero Wiki is quickly growing into the Internet's definitive source for the world of 2200 km/h+, from pilots to machines, and is the founding part of MuteCity.org, the web's first major F-Zero community.",
       "logo": "/images/logos/fzerowiki.png",
-      "url": "https://mutecity.org/wiki/$1",
+      "url": "https://fzero.wiki/wiki/$1",
       "mainpage": "F-Zero_Wiki",
       "interwiki": "fzerowiki",
-      "chat": "https://mutecity.org/wiki/Special:WebChat",
-      "discord": "https://discord.gg/pYghWh3",
+      "discord": "https://discord.gg/2rkak97qFJ",
       "facebook": "https://facebook.com/MuteCity.org",
-      "twitter": "https://twitter.com/MuteCity_org"
+      "twitter": "https://x.com/MuteCity_org"
     },
     {
       "id": "gsuwiki",
@@ -232,7 +231,7 @@
       "title": "NintendoWiki",
       "description": "Created on May 12, 2010, NintendoWiki (N-Wiki) is a collaborative project by the NIWA team to create an encyclopedia dedicated to Nintendo, being the company around which all other NIWA content is focused. It ranges from mainstream information such as the games and people who work for the company, to the most obscure info like patents and interesting trivia.",
       "logo": "/images/logos/nintendowiki.png",
-      "url": "https://niwanetwork.org/wiki/$1",
+      "url": "https://nintendowiki.net/wiki/$1",
       "mainpage": "Main_Page",
       "interwiki": "nwiki",
       "forums": "http://www.niwanetwork.org/forums/index.php?board=3.0",
